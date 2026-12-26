@@ -9,7 +9,7 @@
     "@hono/conform-validator": "^1.0.0",
     "@hono/oauth-providers": "^0.6.2",
     "consola": "^3.2.3",
-    "hono": "^4.6.3",
+    "hono": "^5.0.0",
     "plainstack": "^0.0.53",
     "zod": "^3.23.8"
   },
